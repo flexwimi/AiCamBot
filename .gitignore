@@ -1,0 +1,5 @@
+.env
+users.db
+__pycache__/
+users.db-wal
+users.db-shm
